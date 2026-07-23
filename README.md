@@ -1,24 +1,24 @@
-# 🧾 Mentahan OCR — Capstone Project DBS
+#  Mentahan OCR — Capstone Project DBS
 
 Proyek ini merupakan **Capstone Project** untuk program **DBS Foundation**. Proyek ini berfokus pada ekstraksi dan strukturisasi informasi dari foto struk belanja Indonesia secara otomatis menggunakan pipeline Deep Learning, OCR, dan Large Language Model (LLM).
 
-## 👥 Profil Pengembang
+##  Profil Pengembang
 - **Nama:** Rani
 - **Gmail:** maharanifetra@gmail.com
 - **Status Proyek:** In Progress
 
 ---
 
-## 📌 Deskripsi Proyek
+##  Deskripsi Proyek
 Mentahan OCR adalah sistem API yang mampu membaca foto struk belanja (termasuk foto nyata, bukan hanya scan) dan mengekstrak informasi seperti nama toko, tanggal, total belanja, dan daftar item secara otomatis menggunakan pipeline:
 
 ```
-📷 Foto Struk → 🔍 Detection Model (crop area struk) → 📝 EasyOCR (ekstrak teks) → 🤖 LLaMA 3 (parse ke JSON terstruktur)
+ Foto Struk →  Detection Model (crop area struk) →  EasyOCR (ekstrak teks) →  LLaMA 3 (parse ke JSON terstruktur)
 ```
 
 ---
 
-## 🗂️ Struktur Folder
+##  Struktur Folder
 ```
 capstone-project-dbs/
 ├── main.py                               # FastAPI server
@@ -32,7 +32,7 @@ capstone-project-dbs/
 
 ---
 
-## ⚙️ Setup & Instalasi
+##  Setup & Instalasi
 
 **1. Clone repo**
 ```bash
@@ -65,7 +65,7 @@ Server berjalan di `http://localhost:8001`
 
 ---
 
-## 🚀 Endpoints
+##  Endpoints
 
 | Method | Endpoint | Deskripsi |
 |--------|----------|-----------|
@@ -95,7 +95,7 @@ Server berjalan di `http://localhost:8001`
 
 ---
 
-## ⚠️ Catatan
+##  Catatan
 - Jangan commit file `.env` ke GitHub — token HF bisa auto-revoked
 - EasyOCR membutuhkan RAM minimal 8GB saat berjalan di CPU
 - Pastikan model `Llama-3.3-70B-Instruct` sudah mendapat akses di HuggingFace
