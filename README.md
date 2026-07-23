@@ -75,7 +75,7 @@ Server berjalan di `http://localhost:8001`
 
 ---
 
-## 📤 Contoh Output
+##  Contoh Output
 ```json
 {
   "store_name": "Indomaret",
